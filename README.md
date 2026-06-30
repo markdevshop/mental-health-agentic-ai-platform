@@ -1,9 +1,8 @@
 # 🧠 Mental Health Agentic AI Platform
 
-[![CI](https://github.com/JIYA-YDV/Mental-Health-Agentic-AI-Platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JIYA-YDV/Mental-Health-Agentic-AI-Platform/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/JIYA-YDV/Mental-Health-Agentic-AI-Platform/branch/main/graph/badge.svg)](https://codecov.io/gh/JIYA-YDV/Mental-Health-Agentic-AI-Platform)
-[![Tests](https://img.shields.io/badge/tests-59%20passing-brightgreen)](https://github.com/JIYA-YDV/Mental-Health-Agentic-AI-Platform/actions)
-[![Coverage](https://img.shields.io/badge/coverage-74.4%25-green)](https://github.com/JIYA-YDV/Mental-Health-Agentic-AI-Platform)
+[![CI](https://github.com/blubird28/Mental-Health-Agentic-AI-Platform/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/blubird28/Mental-Health-Agentic-AI-Platform/actions/workflows/ci.yml)
+[![Tests](https://img.shields.io/badge/tests-59%20passing-brightgreen)](https://github.com/blubird28/Mental-Health-Agentic-AI-Platform/actions)
+[![Coverage](https://img.shields.io/badge/coverage-74.4%25-green)](https://github.com/blubird28/Mental-Health-Agentic-AI-Platform)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104.1-009688)](https://fastapi.tiangolo.com/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28.1-FF4B4B)](https://streamlit.io/)
@@ -126,7 +125,7 @@ python -m evaluation.benchmark --samples 1000 --seed 42
 ### 1. Clone & Setup
 
 ```bash
-git clone https://github.com/JIYA-YDV/Mental-Health-Agentic-AI-Platform.git
+git clone https://github.com/blubird28/Mental-Health-Agentic-AI-Platform.git
 cd Mental-Health-Agentic-AI-Platform
 
 python -m venv venv
@@ -517,13 +516,12 @@ MIT — see [LICENSE](LICENSE).
 ## 🙏 Acknowledgments
 
 - [HuggingFace Transformers](https://huggingface.co/) — model ecosystem
-- [j-hartmann](https://huggingface.co/j-hartmann/emotion-english-distilroberta-base) — base emotion model
+- [emotion-english-distilroberta-base](https://huggingface.co/j-hartmann/emotion-english-distilroberta-base) — base emotion model
 - [ChromaDB](https://www.trychroma.com/) — embedded vector store
 - [FastAPI](https://fastapi.tiangolo.com/) & [Streamlit](https://streamlit.io/) — the magic that makes this work
 
 ---
 
 <p align="center">
-  Built with ❤️ by <a href="https://github.com/JIYA-YDV">Jiya Yadav</a> for mental health awareness.<br>
   ⭐ If this project helps you, please consider starring the repo!
 </p>
